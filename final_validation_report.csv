@@ -1,0 +1,11 @@
+check,result,status,details
+Input row count,51274,PASS,Final output preserves every original team-game row.
+Final feature count,38,PASS,38 retained from the original 40.
+Metadata columns,"game_pk, team",PASS,Game and team identifiers retained.
+Duplicate game/team keys,0,PASS,Expected zero duplicate keys.
+Games represented,25637,PASS,Unique games represented in final output.
+Teams per game,2,PASS,Every game must contain exactly two unique teams.
+Missing feature values,0,PASS,No missing values in selected features.
+Non-finite feature values,0,PASS,No infinite or non-finite values.
+Constant selected features,0,PASS,None.
+Original feature file,Unmodified,PASS,Finalization reads original features.csv and writes separate outputs.

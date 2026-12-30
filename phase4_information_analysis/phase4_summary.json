@@ -1,0 +1,39 @@
+{
+    "dataset": {
+        "rows": 51274,
+        "original_columns": 42,
+        "analyzed_features": 40,
+        "exact_duplicate_columns": 0,
+        "constant_features_removed": 0,
+        "missing_values_before_imputation": 0
+    },
+    "mutual_information": {
+        "nmi_bins": 12,
+        "sample_size": 15000,
+        "high_dependency_pairs": 0,
+        "mean_pairwise_nmi": 0.040783265058676514,
+        "maximum_pairwise_nmi": 0.6551874529004112
+    },
+    "bootstrap": {
+        "repeats": 5,
+        "sample_size": 10000,
+        "stable_high_dependency_pairs": 0
+    },
+    "ridge_reconstruction": {
+        "folds": 5,
+        "highly_reconstructible_features": 24,
+        "moderately_reconstructible_features": 11,
+        "mean_reconstruction_r2": 0.8503317884457668
+    },
+    "volume_adjustment": {
+        "performed": true,
+        "volume_feature": "pitches_thrown"
+    },
+    "redundancy_graph": {
+        "threshold": 0.85,
+        "redundancy_clusters": 0
+    },
+    "structural_distinctiveness": {
+        "potentially_distinct_features": 5
+    }
+}

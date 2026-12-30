@@ -1,0 +1,95 @@
+PHASE 5 — EVIDENCE-BASED FEATURE SELECTION
+========================================================================
+Input: /kaggle/working/features.csv
+Rows: 51,274
+Games: 25,637
+Seasons: [2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026]
+Input features: 40
+Provisional features: 40
+Exact duplicate pairs: 0
+
+FEATURE STATUS COUNTS
+RETAIN_CANDIDATE    40
+
+HIGHEST PAIRWISE NMI
+                       feature_a                        feature_b           family_a           family_b  normalized_mutual_information  conditional_mi_given_pitch_volume_nats  same_family
+              pitch_velocity_sum       pitch_velocity_squared_sum           velocity           velocity                       0.685076                                0.528170         True
+                  pitches_thrown               pitch_velocity_sum           workload           velocity                       0.642085                                0.236421        False
+                  pitches_thrown       pitch_velocity_squared_sum           workload           velocity                       0.490524                                0.126850        False
+              pitches_seen_count         zone_center_distance_sum           workload     plate_geometry                       0.422436                                0.861110        False
+                  pitches_thrown   pitch_zone_center_distance_sum           workload     plate_geometry                       0.422436                                0.094685        False
+              pitch_velocity_sum pitch_acceleration_magnitude_sum           velocity           movement                       0.415200                                0.118527        False
+              pitch_velocity_sum      pitch_release_extension_sum           velocity  release_mechanics                       0.410800                                0.114368        False
+                  pitches_thrown pitch_acceleration_magnitude_sum           workload           movement                       0.404999                                0.090690        False
+                  pitches_thrown      pitch_release_extension_sum           workload  release_mechanics                       0.400081                                0.086405        False
+              pitch_velocity_sum   pitch_zone_center_distance_sum           velocity     plate_geometry                       0.394585                                0.073294        False
+      pitch_velocity_squared_sum pitch_acceleration_magnitude_sum           velocity           movement                       0.377079                                0.098264        False
+      pitch_velocity_squared_sum      pitch_release_extension_sum           velocity  release_mechanics                       0.372776                                0.094462        False
+              pitch_velocity_sum              pitch_spin_rate_sum           velocity               spin                       0.358992                                0.096582        False
+                  pitches_thrown              pitch_spin_rate_sum           workload               spin                       0.348792                                0.071382        False
+        zone_center_distance_sum                  plate_x_abs_sum     plate_geometry     plate_geometry                       0.346658                                0.705797         True
+  pitch_zone_center_distance_sum                 pitch_ball_count     plate_geometry        game_events                       0.336503                                0.124425        False
+                      ball_count         zone_center_distance_sum        game_events     plate_geometry                       0.336503                                0.685954        False
+      pitch_velocity_squared_sum   pitch_zone_center_distance_sum           velocity     plate_geometry                       0.334986                                0.044192        False
+pitch_acceleration_magnitude_sum      pitch_release_extension_sum           movement  release_mechanics                       0.334261                                0.084432        False
+      pitch_velocity_squared_sum              pitch_spin_rate_sum           velocity               spin                       0.332196                                0.083299        False
+                  pitches_thrown                 pitch_ball_count           workload        game_events                       0.327102                                0.060778        False
+              pitches_seen_count                       ball_count           workload        game_events                       0.327102                                0.667042        False
+              pitches_seen_count                  plate_z_abs_sum           workload     plate_geometry                       0.325855                                0.658103        False
+pitch_acceleration_magnitude_sum              pitch_spin_rate_sum           movement               spin                       0.305742                                0.079073        False
+pitch_acceleration_magnitude_sum   pitch_zone_center_distance_sum           movement     plate_geometry                       0.305484                                0.043883        False
+              pitch_velocity_sum                 pitch_ball_count           velocity        game_events                       0.299162                                0.037142        False
+                     swing_count                    contact_count batter_interaction batter_interaction                       0.295082                                0.598949         True
+              pitches_seen_count                  plate_x_abs_sum           workload     plate_geometry                       0.293581                                0.595171        False
+             pitch_spin_rate_sum      pitch_release_extension_sum               spin  release_mechanics                       0.286356                                0.059877        False
+     pitch_release_extension_sum   pitch_zone_center_distance_sum  release_mechanics     plate_geometry                       0.285347                                0.031320        False
+
+FEATURES FLAGGED FOR REVIEW
+Empty DataFrame
+Columns: [feature, family, non_null_count, non_null_fraction, zero_count, zero_prevalence, unique_values, mean, std, variance, minimum, maximum, is_constant, most_dependent_feature, max_pairwise_nmi, max_conditional_mi_nats, max_bootstrap_redundancy_frequency, grouped_cv_reconstruction_r2_mean, grouped_cv_reconstruction_r2_std, evidence_status]
+Index: []
+
+RIDGE RECONSTRUCTION
+                           feature             family  grouped_cv_reconstruction_r2_mean  grouped_cv_reconstruction_r2_std  sample_rows  predictor_count
+                       swing_count batter_interaction                           0.999989                          0.000003        12000               39
+                     contact_count batter_interaction                           0.999987                          0.000003        12000               39
+                        foul_count batter_interaction                           0.999947                          0.000010        12000               39
+                pitches_seen_count           workload                           0.999944                          0.000015        12000               39
+                       whiff_count batter_interaction                           0.999826                          0.000032        12000               39
+                     in_play_count batter_interaction                           0.999727                          0.000025        12000               39
+                        ball_count        game_events                           0.999520                          0.000179        12000               39
+                pitch_velocity_sum           velocity                           0.998063                          0.002387        12000               39
+               called_strike_count batter_interaction                           0.996497                          0.001397        12000               39
+        pitch_velocity_squared_sum           velocity                           0.994508                          0.004803        12000               39
+                    pitches_thrown           workload                           0.992389                          0.002233        12000               39
+              pitch_fastball_count    pitch_selection                           0.988855                          0.011992        12000               39
+               fastball_seen_count    pitch_selection                           0.984561                          0.010351        12000               39
+      pitch_movement_magnitude_sum           movement                           0.983959                          0.000703        12000               39
+              pitch_breaking_count    pitch_selection                           0.982911                          0.018279        12000               39
+               breaking_seen_count    pitch_selection                           0.976484                          0.015709        12000               39
+              pitch_offspeed_count    pitch_selection                           0.966000                          0.036562        12000               39
+   pitch_vertical_movement_abs_sum           movement                           0.964605                          0.001726        12000               39
+  pitch_acceleration_magnitude_sum           movement                           0.959899                          0.001427        12000               39
+               offspeed_seen_count    pitch_selection                           0.953383                          0.031676        12000               39
+          zone_center_distance_sum     plate_geometry                           0.949259                          0.008918        12000               39
+ pitch_horizontal_movement_abs_sum           movement                           0.948804                          0.002071        12000               39
+                  pitch_ball_count        game_events                           0.932846                          0.002530        12000               39
+    pitch_zone_center_distance_sum     plate_geometry                           0.920437                          0.004812        12000               39
+                pitch_strike_count        game_events                           0.886356                          0.007988        12000               39
+       pitch_release_extension_sum  release_mechanics                           0.869403                          0.017296        12000               39
+                   plate_x_abs_sum     plate_geometry                           0.851790                          0.005130        12000               39
+                   plate_z_abs_sum     plate_geometry                           0.841863                          0.009890        12000               39
+               pitch_spin_rate_sum               spin                           0.840321                          0.013422        12000               39
+                  zone_pitch_count       unclassified                           0.839590                          0.014547        12000               39
+             strikeout_event_count        game_events                           0.809040                          0.013920        12000               39
+   pitch_movement_vector_shift_sum           movement                           0.784552                          0.009128        12000               39
+                   hit_event_count        game_events                           0.716108                          0.016650        12000               39
+          pitch_velocity_shock_sum           velocity                           0.683158                          0.003574        12000               39
+                  walk_event_count        game_events                           0.634314                          0.007895        12000               39
+      zone_boundary_pressure_count     plate_geometry                           0.543508                          0.020474        12000               39
+pitch_zone_boundary_pressure_count     plate_geometry                           0.428207                          0.017124        12000               39
+     pitch_release_point_shift_sum  release_mechanics                           0.336570                          0.016121        12000               39
+              home_run_event_count        game_events                           0.175106                          0.020161        12000               39
+         pitch_batters_faced_count           workload                           0.125058                          0.013863        12000               39
+
+IMPORTANT: This output is a diagnostic shortlist, not an automatic scientific verdict. High dependence does not prove a feature is useless.

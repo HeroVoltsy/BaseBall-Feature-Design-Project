@@ -1,0 +1,100 @@
+{
+  "project": "Baseball Feature Design Hackathon",
+  "generated_utc": "2026-12-30T18:57:52.849897+00:00",
+  "source_file": "/kaggle/working/features.csv",
+  "source_sha256": "0b5d6292c2d4cccd94841b344a90fd2d664f908f24e24f16cf4f6421cf9f2f4e",
+  "rows": 51274,
+  "unique_games": 25637,
+  "metadata_columns": [
+    "game_pk",
+    "team"
+  ],
+  "original_feature_count": 40,
+  "final_feature_count": 38,
+  "excluded_features": {
+    "swing_count": "Excluded as a near-derived aggregate: contact_count + whiff_count reconstructed it in 99.9902% of rows.",
+    "contact_count": "Excluded as a near-derived aggregate: foul_count + in_play_count reconstructed it in 99.7445% of rows."
+  },
+  "retained_features": [
+    "pitches_thrown",
+    "pitch_batters_faced_count",
+    "pitches_seen_count",
+    "pitch_velocity_sum",
+    "pitch_velocity_squared_sum",
+    "pitch_velocity_shock_sum",
+    "pitch_acceleration_magnitude_sum",
+    "pitch_movement_magnitude_sum",
+    "pitch_horizontal_movement_abs_sum",
+    "pitch_vertical_movement_abs_sum",
+    "pitch_movement_vector_shift_sum",
+    "pitch_spin_rate_sum",
+    "pitch_release_extension_sum",
+    "pitch_release_point_shift_sum",
+    "pitch_zone_center_distance_sum",
+    "pitch_zone_boundary_pressure_count",
+    "zone_center_distance_sum",
+    "zone_boundary_pressure_count",
+    "plate_x_abs_sum",
+    "plate_z_abs_sum",
+    "zone_pitch_count",
+    "pitch_fastball_count",
+    "pitch_breaking_count",
+    "pitch_offspeed_count",
+    "fastball_seen_count",
+    "breaking_seen_count",
+    "offspeed_seen_count",
+    "pitch_strike_count",
+    "pitch_ball_count",
+    "whiff_count",
+    "called_strike_count",
+    "foul_count",
+    "ball_count",
+    "in_play_count",
+    "strikeout_event_count",
+    "walk_event_count",
+    "hit_event_count",
+    "home_run_event_count"
+  ],
+  "files": {
+    "features_final.csv": {
+      "bytes": 15138123,
+      "sha256": "10699d2ff98ed361ac964787cc89fa5572f16a49f374d194d0a7f3e4d64a4389"
+    },
+    "feature_dictionary.csv": {
+      "bytes": 6669,
+      "sha256": "91367c082c77dfd51cd3e396109531aa4e028563b345b1ab1b8b391ea6955f3e"
+    },
+    "feature_selection_audit.csv": {
+      "bytes": 7865,
+      "sha256": "f0704dcce5377aec7b830812506815c74d7ceaf010838683cb03720195a993f4"
+    },
+    "final_validation_report.csv": {
+      "bytes": 734,
+      "sha256": "2b617bb18cd2e0f01b3fd395b731e77e0b986934589c3924ad5eef713b7de712"
+    },
+    "README.md": {
+      "bytes": 2493,
+      "sha256": "6c8bd70ca47264fdc2d9b6eae13d115df9d8de02ab77e471d0521f0bce5b86f4"
+    },
+    "technical_writeup.md": {
+      "bytes": 13394,
+      "sha256": "468bde4612bcc5c165383be562e15aa9a84a71d1fe9b21fc26c74604885ae08b"
+    },
+    "structural_pairwise_equality.csv": {
+      "bytes": 103601,
+      "sha256": "ed4d993f775e0ca8fa39d6602e37fae42988bdf80dcc12b2312ee77c86ce646b"
+    },
+    "candidate_count_identities.csv": {
+      "bytes": 739,
+      "sha256": "4182420abc2c569445dc71df7685ca590e51cf8823963cb46673aa7dbe921ada"
+    },
+    "volume_adjusted_partial_dependence.csv": {
+      "bytes": 63631,
+      "sha256": "4e7fbf53e74f392738e912c477dec5c43775e8555384a3a54abc59be68349ea5"
+    },
+    "focused_semantic_pair_audit.csv": {
+      "bytes": 1471,
+      "sha256": "e148a72d1828487e6893ccb0edaecbd372844c3c511e04d1831469a8cc0ee797"
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "input_file": "/kaggle/working/features.csv",
+  "rows": 51274,
+  "games": 25637,
+  "seasons": [
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "input_feature_count": 40,
+  "provisional_feature_count": 40,
+  "exact_duplicate_pairs": 0,
+  "constant_features": 0,
+  "feature_status_counts": {
+    "RETAIN_CANDIDATE": 40
+  },
+  "bootstrap_replicates": 20,
+  "bootstrap_game_clusters_per_replicate": 1500,
+  "ridge_diagnostic_rows": 12000,
+  "diagnostic_only": true,
+  "no_predictive_target_used": true,
+  "no_submitted_feature_normalization": true,
+  "no_external_data_used": true
+}

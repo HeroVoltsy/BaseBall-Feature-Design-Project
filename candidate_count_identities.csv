@@ -1,0 +1,5 @@
+target_feature,component_features,number_of_components,sample_exact_fraction,sample_within_one_fraction,full_exact_fraction,full_within_one_fraction,full_mean_absolute_error,full_max_absolute_error,exact_identity_candidate,near_identity_candidate
+swing_count,contact_count + whiff_count,2,1.0,1.0,0.9999024846900963,1.0,9.751530990365488e-05,1.0,True,True
+contact_count,foul_count + in_play_count,2,0.9982,1.0,0.9974450988805242,1.0,0.0025549011194757,1.0,True,True
+swing_count,whiff_count + foul_count + in_play_count,3,0.9982,1.0,0.9973475835706206,1.0,0.0026524164293794,1.0,True,True
+pitches_seen_count,swing_count + called_strike_count + ball_count,3,0.98,0.9998,0.9817451339860358,0.9995319265124624,0.0187424425634824,3.0,True,True

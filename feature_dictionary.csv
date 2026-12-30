@@ -1,0 +1,39 @@
+feature_id,feature_name,feature_family,definition,representation,aggregation_level,transformation_policy
+1,pitches_thrown,Pitch workload,Total number of pitches thrown by the team during the game.,Raw pitch count.,Team-game,Deterministic; raw aggregate; no normalization
+2,pitch_batters_faced_count,Pitch workload,Aggregated count of batters faced represented by the pitch-level records.,Raw event count.,Team-game,Deterministic; raw aggregate; no normalization
+3,pitches_seen_count,Pitch workload,Total pitches recorded as seen by the batting side.,Raw pitch count.,Team-game,Deterministic; raw aggregate; no normalization
+4,pitch_velocity_sum,Velocity,Sum of recorded pitch release velocities.,Sum of pitch velocities.,Team-game,Deterministic; raw aggregate; no normalization
+5,pitch_velocity_squared_sum,Velocity,"Sum of squared recorded pitch release velocities, retaining second-order velocity magnitude information.",Sum of squared velocities.,Team-game,Deterministic; raw aggregate; no normalization
+6,pitch_velocity_shock_sum,Velocity dynamics,Sum of the engineered pitch-to-pitch velocity-change magnitudes.,Sum of absolute velocity changes.,Team-game,Deterministic; raw aggregate; no normalization
+7,pitch_acceleration_magnitude_sum,Pitch physics,Sum of derived pitch acceleration magnitudes from available pitch movement and flight information.,Sum of magnitudes.,Team-game,Deterministic; raw aggregate; no normalization
+8,pitch_movement_magnitude_sum,Pitch physics,Sum of pitch movement vector magnitudes.,Sum of magnitudes.,Team-game,Deterministic; raw aggregate; no normalization
+9,pitch_horizontal_movement_abs_sum,Pitch physics,Sum of absolute horizontal movement magnitudes.,Sum of absolute movement.,Team-game,Deterministic; raw aggregate; no normalization
+10,pitch_vertical_movement_abs_sum,Pitch physics,Sum of absolute vertical movement magnitudes.,Sum of absolute movement.,Team-game,Deterministic; raw aggregate; no normalization
+11,pitch_movement_vector_shift_sum,Pitch physics,Sum of engineered changes in pitch movement vectors across consecutive pitches.,Sum of vector-change magnitudes.,Team-game,Deterministic; raw aggregate; no normalization
+12,pitch_spin_rate_sum,Release mechanics,Sum of recorded pitch spin rates.,Sum of spin rates.,Team-game,Deterministic; raw aggregate; no normalization
+13,pitch_release_extension_sum,Release mechanics,Sum of recorded pitch release extension values.,Sum of extension measurements.,Team-game,Deterministic; raw aggregate; no normalization
+14,pitch_release_point_shift_sum,Release mechanics,Sum of engineered release-point displacement magnitudes.,Sum of displacement magnitudes.,Team-game,Deterministic; raw aggregate; no normalization
+15,pitch_zone_center_distance_sum,Plate geometry,Sum of pitch-to-zone-center distance measurements.,Sum of geometric distances.,Team-game,Deterministic; raw aggregate; no normalization
+16,pitch_zone_boundary_pressure_count,Plate geometry,Count of pitches satisfying the engineered strike-zone boundary-pressure condition.,Raw event count.,Team-game,Deterministic; raw aggregate; no normalization
+17,zone_center_distance_sum,Plate geometry,Aggregated distance from observed pitch locations to the strike-zone center.,Sum of geometric distances.,Team-game,Deterministic; raw aggregate; no normalization
+18,zone_boundary_pressure_count,Plate geometry,Count of pitches meeting the strike-zone boundary-pressure condition in the corresponding plate-location representation.,Raw event count.,Team-game,Deterministic; raw aggregate; no normalization
+19,plate_x_abs_sum,Plate geometry,Sum of absolute horizontal plate-location coordinates.,Sum of absolute coordinates.,Team-game,Deterministic; raw aggregate; no normalization
+20,plate_z_abs_sum,Plate geometry,Sum of absolute vertical plate-location coordinates.,Sum of absolute coordinates.,Team-game,Deterministic; raw aggregate; no normalization
+21,zone_pitch_count,Plate geometry,Count of pitches classified within the engineered strike-zone region.,Raw event count.,Team-game,Deterministic; raw aggregate; no normalization
+22,pitch_fastball_count,Pitch selection,Count of pitches classified as fastballs.,Raw pitch count.,Team-game,Deterministic; raw aggregate; no normalization
+23,pitch_breaking_count,Pitch selection,Count of pitches classified as breaking pitches.,Raw pitch count.,Team-game,Deterministic; raw aggregate; no normalization
+24,pitch_offspeed_count,Pitch selection,Count of pitches classified as offspeed pitches.,Raw pitch count.,Team-game,Deterministic; raw aggregate; no normalization
+25,fastball_seen_count,Pitch selection,Count of fastballs represented in the batting-side pitch-seen aggregation.,Raw pitch count.,Team-game,Deterministic; raw aggregate; no normalization
+26,breaking_seen_count,Pitch selection,Count of breaking pitches represented in the batting-side pitch-seen aggregation.,Raw pitch count.,Team-game,Deterministic; raw aggregate; no normalization
+27,offspeed_seen_count,Pitch selection,Count of offspeed pitches represented in the batting-side pitch-seen aggregation.,Raw pitch count.,Team-game,Deterministic; raw aggregate; no normalization
+28,pitch_strike_count,Pitch events,Count of pitches classified as strikes.,Raw pitch count.,Team-game,Deterministic; raw aggregate; no normalization
+29,pitch_ball_count,Pitch events,Count of pitches classified as balls.,Raw pitch count.,Team-game,Deterministic; raw aggregate; no normalization
+30,whiff_count,Batter events,Count of swing-and-miss events.,Raw event count.,Team-game,Deterministic; raw aggregate; no normalization
+31,called_strike_count,Batter events,Count of called-strike events.,Raw event count.,Team-game,Deterministic; raw aggregate; no normalization
+32,foul_count,Batter events,Count of foul-ball events.,Raw event count.,Team-game,Deterministic; raw aggregate; no normalization
+33,ball_count,Batter events,Count of ball events in the corresponding event aggregation.,Raw event count.,Team-game,Deterministic; raw aggregate; no normalization
+34,in_play_count,Batter events,Count of balls put into play.,Raw event count.,Team-game,Deterministic; raw aggregate; no normalization
+35,strikeout_event_count,Game outcomes,Count of strikeout events.,Raw event count.,Team-game,Deterministic; raw aggregate; no normalization
+36,walk_event_count,Game outcomes,Count of walk events.,Raw event count.,Team-game,Deterministic; raw aggregate; no normalization
+37,hit_event_count,Game outcomes,Count of hit events.,Raw event count.,Team-game,Deterministic; raw aggregate; no normalization
+38,home_run_event_count,Game outcomes,Count of home-run events.,Raw event count.,Team-game,Deterministic; raw aggregate; no normalization
